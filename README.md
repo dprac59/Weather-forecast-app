@@ -6,3 +6,7 @@
 
 ### 📦 Файлы для скачивания (Assets)
 Скачайте zip-файл  ниже в разделе **Assets**. Если Windows выдаст предупреждение безопасности (SmartScreen), нажмите *«Подробнее» -> «Выполнить в любом случае»* (это нормально для новых программ без платного цифрового сертификата).
+### Скриншоты ###
+
+<img width="1280" height="1024" alt="изображение" src="https://github.com/user-attachments/assets/2f80d8eb-6801-4107-b9fe-a328d322062c" />
+<img width="1280" height="1024" alt="изображение" src="https://github.com/user-attachments/assets/a7c3549b-1b91-4efc-a346-87723a1c69de" />
